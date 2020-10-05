@@ -1,3 +1,4 @@
-TODO
-
-Brief description of the main obstacles the team can face during production.
+- Communication with the PO may not always be the best.
+- Intra-group communication and organization failures.
+- Too much pull request convergences.
+- Low familiarity with the project's theme, that is economy, business and the stock market.

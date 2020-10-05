@@ -1,5 +1,3 @@
-Market Research
-
 There is a variety of applications to help users with the stock market. We found some that are similar to SmartXchange. 
 
 One of them is Investopedia which allows the user to create or join games, where he competes with the remaining investors. This application uses real-life data, unlike ours.

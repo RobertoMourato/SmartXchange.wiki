@@ -1,3 +1,3 @@
 **Class Diagram**
 
-![LDSO_UML.pdf](uploads/77345deda180586a253ed54f259e13c9/LDSO_UML.pdf)
+![LDSO_UML](uploads/8d76cf8f76985d9eb51058a4295a09b3/LDSO_UML.png)

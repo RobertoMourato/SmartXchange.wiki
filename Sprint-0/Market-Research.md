@@ -3,6 +3,9 @@ TODO
 examples of similar projects
 
 
+
+
+
 Market Research
 
 There is a variety of applications to help users with the stock market. We found some that are similar to SmartXchange. 

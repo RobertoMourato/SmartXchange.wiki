@@ -1,6 +1,6 @@
 This project was made during the LDSO course of FEUP.
 
-**TEAM**
+# TEAM
 
 - Christopher Fernandes de Abreu - up201604735@fe.up.pt
 - José Diogo da Cunha Moreira Trindade Martins - up201504761@fe.up.pt
@@ -10,14 +10,14 @@ This project was made during the LDSO course of FEUP.
 - Rita Nunes da Mota - up201703964@fe.up.pt
 - Vinicius Ribeiro Furlan - up202001495@fe.up.pt
 
-**Product Owners**
+# Product Owners
 
 - Raquel Sousa - raquel.sousa@inova.business
 - Hélder Oliveira - helder.oliveira@inova.business
 
-**Wiki Documentation:**
+# Wiki Documentation:
 
-_**Sprint 0**_
+**Sprint 0**
 
 - [Domain Analysis](Sprint 0/Domain Analysis)
 - [First Architectural Definition](Sprint 0/First Architectural Definition)

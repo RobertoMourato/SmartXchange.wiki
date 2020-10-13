@@ -1,0 +1,6 @@
+- SuperAdmin is the one who creates a Manager account (by email)
+- The competition final date can only be changed by the manager and after the competition has been created
+- The enterprise can create news articles but news articles will aslo be automatically generated
+- Do not make all the entrepreneur's questions available at the beginning to create a more dynamic game
+- We decided with the PO that there will always be a meeting on wednesdays
+- Mockups will have to be redone

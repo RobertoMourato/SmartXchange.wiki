@@ -1,4 +1,3 @@
 - Communication with the PO may not always be the best.
 - Intra-group communication and organization failures.
-- Too much pull request convergences.
 - Low familiarity with some economy, business and stock market concepts.

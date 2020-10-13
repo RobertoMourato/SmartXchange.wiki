@@ -1,3 +1,3 @@
 # Component Diagram
 
-![Component_Diagram](uploads/b38efbc0149331eb9a514cd4bfd93deb/Component_Diagram.png)
+![Component_Diagram](uploads/c4a8a9fd9eeb2af1de35d37cc793f209/Component_Diagram.png)

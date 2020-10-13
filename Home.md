@@ -2,7 +2,7 @@ This project was made during the LDSO course of FEUP.
 
 # TEAM
 
-- Christopher Fernandes de Abreu - up201604735@fe.up.pt
+- Christopher Fernandes de Abreu - up201604735@fe.up.pt (SPO)
 - José Diogo da Cunha Moreira Trindade Martins - up201504761@fe.up.pt
 - Lucas Vieira Casalderrey Vilard Stein - up201606398@fe.up.pt (Team Leader)
 - Murilo de Mendonça Couceiro - up202003377@fe.up.pt

@@ -1,3 +1,3 @@
-- Communication with the PO may not always be the best.
-- Intra-group communication and organization failures.
-- Low familiarity with some economy, business and stock market concepts.
+- Communication with the PO may not always be the best. Solution: weekly meetings with staff and PO, if communication doesn't get better, then immediately report to professor.
+- Intra-group communication and organization failures. Solution: Daily updates on what each member is doing and utilize auxiliaries programs to split tasks.
+- Low familiarity with some economy, business and stock market concepts. Solution: Find researches on the subjects to better understand the aplication.

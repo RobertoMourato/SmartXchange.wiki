@@ -1,0 +1,6 @@
+- Discussed POs expectations in relation to the website design, since we are are not designers
+- After discussing the possibility of delivering a small report with documentation of the project to the PO at the end of the course, we decided we could do it
+- Showed the PO all the progress we made to this point
+- Showed the database diagram to the PO, waiting for the feedback by email
+- Clarified that a player can only be participating in one game at a time
+- Discussed the evaluation for sprint 0

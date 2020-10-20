@@ -1,0 +1,4 @@
+- PO gave us feedback on the database class diagram we made, some minor adjustments need to be made
+- We showed the PO everything we did on sprint 1
+- Discussed what needs to be done in sprint 2: finish everything that wasn't finished on sprint 1, focus on manager and superAdmin, authentication and possibly creating a competition
+- Next meeting scheduled

@@ -1,0 +1,4 @@
+- We have a server running locally
+- We also have a database running locally (not the final version since the PO has made some requests regarding the class diagram we implemented)
+- We have a simple pipeline running with the build stage, test stage and production stage
+- Every page has a corresponding mockup now

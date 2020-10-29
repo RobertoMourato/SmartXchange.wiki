@@ -1,0 +1,3 @@
+- Discussed with the PO how the invites would be sent to the users and came to the conclusion that they will receive an email with the invitation for a competition and the information on how to join it. 
+- We also came to the conclusion we need to add a screen wich lists all the users who are in a competition that hasen't strarted yet. Analysing this screen the manager can initiate the competition by scpecifying its parameters. After the star of the competition, no more players can enter it. 
+- Showed the PO our current database to see if everything was in order. 

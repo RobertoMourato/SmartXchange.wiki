@@ -1,0 +1,4 @@
+- We asked the PO for a suggestion on the API documentation, he suggested Swagger OpenAPI.
+- We showed the PO the state of the project and everything we done the previous week.
+- Reschedule next week's meeting.
+- Validated what was done on the front-end.

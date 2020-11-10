@@ -1,7 +1,4 @@
-- Final version of the database model aproved by the PO
-- We have the sequelize migrations and nodeJS models for the two types of tenents (super-admin and manager), users, company and competition
 - Users can loggin
 - Managers can invite users by email
-- Pages related to the Super-Admin interface
+- Super-Admin interface
 - Default Nav bar
-- Pipeline is no longer broken

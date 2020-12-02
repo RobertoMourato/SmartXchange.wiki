@@ -12,3 +12,6 @@ The description of the issues needs to be improved as well.
 **Stop Doing**
 
 Stop working on issues without the description being and related branch being correct.
+
+#### Happiness Meter
+![happiness_meter](uploads/85feffcd922a9af931e642de5d6418e9/happiness_meter.png)

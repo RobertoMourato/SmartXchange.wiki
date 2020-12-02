@@ -24,3 +24,13 @@ This project was made during the LDSO course of FEUP.
 - [Main Risks](Sprint 0/Main Risks)
 - [Market Research](Sprint 0/Market Research)
 - [Product Vision](Sprint 0/Product Vision)
+
+**Sprint 1**
+- [Burndown Chart](Sprint 1/Burndown Chart)
+- [Retrospective](Sprint 1/Retrospective)
+- [What's New](Sprint 1/What's New)
+
+**Sprint 2**
+- [Burndown Chart](Sprint 2/Burndown Chart)
+- [Retrospective](Sprint 2/Retrospective)
+- [What's New](Sprint 2/What's New)

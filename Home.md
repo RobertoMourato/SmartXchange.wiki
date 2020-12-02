@@ -34,3 +34,8 @@ This project was made during the LDSO course of FEUP.
 - [Burndown Chart](Sprint 2/Burndown Chart)
 - [Retrospective](Sprint 2/Retrospective)
 - [What's New](Sprint 2/What's New)
+
+**Sprint 3**
+- [Burndown Chart](Sprint 3/Burndown Chart)
+- [Retrospective](Sprint 3/Retrospective)
+- [What's New](Sprint 3/What's New)

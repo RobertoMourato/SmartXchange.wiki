@@ -9,3 +9,6 @@ We need to be a lot more efficient throughout the duration of the sprint and not
 **Stop Doing**
 
 Stop working on issues without the description being and related branch being correct.
+
+#### Happiness Meter
+![happiness_meter](uploads/68d714b0e7e5c0b8ee115a2463e3d8ee/happiness_meter.png)

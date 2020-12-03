@@ -1,4 +1,4 @@
 ### Project Burndown Chart
-Expected end of project: Sprint 8
+Expected end of project: Sprint 7
 
-![chart](uploads/2273645a9c7aa6f2dc9956ab818c044e/chart.png)
+![chart](uploads/e2b5323af032715327261da21119961d/chart.png)

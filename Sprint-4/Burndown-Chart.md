@@ -1,0 +1,1 @@
+![chart](uploads/e3a3386dd48ed79824159fd596591418/chart.png)

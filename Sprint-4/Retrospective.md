@@ -7,5 +7,5 @@ We need to be a lot more efficient throughout the duration of the sprint and not
 **Stop Doing**
 Delaying work until the last possible moment.
 
-**Happiness Meter**
+#### Happiness Meter
 ![image](uploads/d49bc871c93a20d322fe0a48c0210d21/image.png)

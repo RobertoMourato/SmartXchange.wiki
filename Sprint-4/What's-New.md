@@ -1,0 +1,8 @@
+- New Users can now create an account
+- Users can now see the market page where all companies from the same competition as the user show on a table with stock price and how much it has grown
+- Users can now buy and sell company stock
+- Users that are Entrepreners can create their own company
+- SuperAdmin has a page to manage all competitions
+- SuperAdmin has a page to manage all managers
+- SuperAdmin can create a new manager
+- Portfolio Page
